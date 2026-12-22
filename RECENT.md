@@ -5,7 +5,6 @@
 <!-- github-feed start -->
 - `14 Dec 2026` - **[JosephCHS starred Abysmal-Kabal/offhand-linux-companion-releases](https://github.com/Abysmal-Kabal/offhand-linux-companion-releases)**
 - `25 Nov 2026` - **[JosephCHS starred tsightler/ring-mqtt](https://github.com/tsightler/ring-mqtt)**
-- `21 Nov 2026` - **[JosephCHS starred Cloeille/picsou-finance](https://github.com/Cloeille/picsou-finance)**
 <!-- github-feed end -->
 <!-- bearblog-feed start -->
 - `24 Jun 2025` - **[New post](https://joechs.bearblog.dev/new-post/)**
